@@ -1,0 +1,5 @@
+# Files git should ignore (OS junk, editor settings)
+.DS_Store
+Thumbs.db
+.vscode/
+node_modules/
